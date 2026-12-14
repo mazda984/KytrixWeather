@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr" w-tid="1">
+<head w-tid="3">
+  
+
+<link rel="stylesheet" href="https://api.websim.com/fonts.css?v=ac662667763e62e911d6fdd2e3d632470badf712">
+<style class="websim-injected websim-ios-mobile-fix">
+/* iOS zoom prevention and overscroll behavior - injected by WebSim */
+html, body {
+  touch-action: pan-x pan-y;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+  overscroll-behavior-y: none;
+}
+input, textarea, select {
+  font-size: max(1rem, 16px) !important;
+}
+</style>
+<script class="websim-injected">__WEBSIM_DATA__={"home":false,"hostOrigin":"https://websim.com","apiOrigin":"https://api.websim.com","isTopLevelFrame":false,"project_id":"bkvtxo3yjhw1q6git1ff","preview":true,"activityCaptureMode":"on","route":{"type":"project","id":"bkvtxo3yjhw1q6git1ff"},"baseUrl":"https://websim.com/p/bkvtxo3yjhw1q6git1ff"}</script>
+<script class="websim-injected" src="https://api.websim.com/dist/index.js?v=ac662667763e62e911d6fdd2e3d632470badf712"></script>
+<meta charset="UTF-8" w-tid="5"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" w-tid="7"/>
+  <meta name="theme-color" content="#081522" w-tid="9"/>
+  <link rel="icon" href="data:," w-tid="11"/>
+  <title w-tid="13">Kytrix Weather</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" w-tid="15"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin w-tid="17"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" w-tid="19"/>
+  <link rel="stylesheet" href="style.css" w-tid="21"/>
+  <script type="module" src="app.js" w-tid="23"></script>
+</head>
+<body w-tid="25">
+  <div class="sky-glow" w-tid="27"></div>
+  <div class="app-shell" w-tid="29">
+    <header class="topbar" w-tid="31">
+      <a class="brand" href="#" aria-label="Kytrix Weather ana sayfa" w-tid="33">
+        <span class="brand-mark" w-tid="35"><span w-tid="37"></span><span w-tid="39"></span><span w-tid="41"></span></span>
+        <span w-tid="43">kytrix<span class="brand-light" w-tid="45">weather</span></span>
+      </a>
+      <form class="search-form" id="search-form" role="search" w-tid="47">
+        <svg viewbox="0 0 24 24" aria-hidden="true" w-tid="49"><circle cx="11" cy="11" r="7" w-tid="51"/><path d="m20 20-4-4" w-tid="53"/></svg>
+        <input id="city-search" autocomplete="off" placeholder="Şehir ara..." aria-label="Şehir ara" w-tid="55"/>
+        <button class="search-submit" type="submit" aria-label="Ara" w-tid="57">↵</button>
+        <div class="suggestions" id="suggestions" hidden w-tid="59"></div>
+      </form>
+      <button class="locate-button" id="locate-button" type="button" aria-label="Konumumu kullan" w-tid="61">
+        <svg viewbox="0 0 24 24" aria-hidden="true" w-tid="63"><circle cx="12" cy="12" r="3" w-tid="65"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3" w-tid="67"/><circle cx="12" cy="12" r="8" w-tid="69"/></svg>
+        <span w-tid="71">Konumum</span>
+      </button>
+    </header>
+
+    <main w-tid="73">
+      <div class="status-line" w-tid="75"><span class="live-dot" w-tid="77"></span><span id="updated-label" w-tid="79">CANLI HAVA DURUMU</span><span class="status-divider" w-tid="81">/</span><span id="local-date" w-tid="83"></span></div>
+      <section class="hero-card" aria-label="Güncel hava durumu" w-tid="85">
+        <div class="hero-copy" w-tid="87">
+          <div class="location-label" w-tid="89"><svg viewbox="0 0 24 24" aria-hidden="true" w-tid="91"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" w-tid="93"/><circle cx="12" cy="10" r="2.5" w-tid="95"/></svg><span id="location-name" w-tid="97">İstanbul, Türkiye</span></div>
+          <div class="temperature-row" w-tid="99"><span id="temperature" w-tid="101">--</span><span class="degree" w-tid="103">°</span></div>
+          <div class="condition" id="condition" w-tid="105">Hava durumu yükleniyor</div>
+          <div class="feels-like" id="feels-like" w-tid="107">Hissedilen --°</div>
+        </div>
+        <div class="hero-art" id="hero-art" aria-hidden="true" w-tid="109"></div>
+        <div class="hero-meta" w-tid="111"><span id="high-low" w-tid="113">Yüksek --° <i w-tid="115"></i> Düşük --°</span><span id="day-label" w-tid="117"></span></div>
+      </section>
+
+      <section class="metrics-grid" aria-label="Hava detayları" w-tid="119">
+        <article class="metric-card" w-tid="121"><div class="metric-heading" w-tid="123"><span class="metric-icon wind-icon" w-tid="125">↗</span><span w-tid="127">RÜZGAR</span></div><div class="metric-value" w-tid="129"><span id="wind-speed" w-tid="131">--</span><small w-tid="133">km/sa</small></div><div class="metric-note" id="wind-direction" w-tid="135">Hafif esinti</div></article>
+        <article class="metric-card" w-tid="137"><div class="metric-heading" w-tid="139"><span class="metric-icon humidity-icon" w-tid="141">◌</span><span w-tid="143">NEM</span></div><div class="metric-value" w-tid="145"><span id="humidity" w-tid="147">--</span><small w-tid="149">%</small></div><div class="meter" w-tid="151"><span id="humidity-meter" w-tid="153"></span></div></article>
+        <article class="metric-card" w-tid="155"><div class="metric-heading" w-tid="157"><span class="metric-icon rain-icon" w-tid="159">⌁</span><span w-tid="161">YAĞIŞ İHTİMALİ</span></div><div class="metric-value" w-tid="163"><span id="rain-chance" w-tid="165">--</span><small w-tid="167">%</small></div><div class="metric-note" id="rain-note" w-tid="169">Bugün</div></article>
+        <article class="metric-card" w-tid="171"><div class="metric-heading" w-tid="173"><span class="metric-icon sun-icon" w-tid="175">☼</span><span w-tid="177">UV ENDEKSİ</span></div><div class="metric-value" w-tid="179"><span id="uv-index" w-tid="181">--</span><small id="uv-level" w-tid="183">/ 11</small></div><div class="meter uv-meter" w-tid="185"><span id="uv-meter" w-tid="187"></span></div></article>
+      </section>
+
+      <section class="forecast-section" w-tid="189">
+        <div class="section-heading" w-tid="191"><div w-tid="193"><span class="section-kicker" w-tid="195">ÖNÜMÜZDEKİ GÜNLER</span><h2 w-tid="197">5 günlük tahmin</h2></div><div class="forecast-caption" w-tid="199">Günlük görünüm</div></div>
+        <div class="forecast-list" id="forecast-list" w-tid="201"><div class="loading-row" w-tid="203">Tahmin yükleniyor<span class="loading-dots" w-tid="205">···</span></div></div>
+      </section>
+      <div class="error-toast" id="error-toast" role="status" w-tid="207"></div>
+    </main>
+    <footer class="footer" w-tid="209"><span w-tid="211">KYTRIX <span class="footer-dot" w-tid="213">●</span> WEATHER</span><span w-tid="215">Hava durumu, bir bakışta.</span></footer>
+  </div>
+</body>
+</html>
